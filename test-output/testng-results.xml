@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-12T04:25:50 PKT" name="Default suite" finished-at="2026-05-12T04:27:07 PKT" duration-ms="77564">
+    <groups>
+    </groups>
+    <test started-at="2026-05-12T04:25:50 PKT" name="Default test" finished-at="2026-05-12T04:27:07 PKT" duration-ms="77564">
+      <class name="MobileAutomation.AndroidAutomation.eCommerce_tc_1">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:MobileAutomation.AndroidAutomation.eCommerce_tc_1@292b08d6]" started-at="2026-05-12T04:25:50 PKT" name="configureAppium" finished-at="2026-05-12T04:26:17 PKT" duration-ms="27498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="FillForm()[pri:0, instance:MobileAutomation.AndroidAutomation.eCommerce_tc_1@292b08d6]" started-at="2026-05-12T04:26:17 PKT" name="FillForm" finished-at="2026-05-12T04:27:02 PKT" duration-ms="44375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FillForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:MobileAutomation.AndroidAutomation.eCommerce_tc_1@292b08d6]" started-at="2026-05-12T04:27:02 PKT" name="tearDown" finished-at="2026-05-12T04:27:07 PKT" duration-ms="5635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- MobileAutomation.AndroidAutomation.eCommerce_tc_1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
